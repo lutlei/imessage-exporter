@@ -1,0 +1,9 @@
+[project]
+name = "ukos-communications"
+version = "0.1.0"
+description = "Extract iMessages, SMS, and call history into Supabase for UkOS cross-referencing"
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg2-binary>=2.9",
+    "python-dotenv>=1.0",
+]

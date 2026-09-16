@@ -7,3 +7,10 @@
 
 # OS Files
 .DS_Store
+
+# UkOS companion - private data and secrets stay local
+.env
+__pycache__/
+.venv/
+communications_*.json
+*.db
